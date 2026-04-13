@@ -1,0 +1,22 @@
+# uv-specific files
+.venv/
+# uv.lock should GENERALLY be committed, but ignore it for libraries if preferred
+# uv.lock 
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.python-version
+
+# Distribution / Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Environments & Secrets
+.env
+.venv/
+env/
+venv/
